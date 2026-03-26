@@ -2,7 +2,7 @@
 
 🔭 Major in BME ( Medicine & Engineering Bachelor)
 
-📫 Find me in Genshin Impact! 😋
+📫 Find me in Genshin Impact ! 😋
 
 <!--
 **baconfish007/baconfish007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
