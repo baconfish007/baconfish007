@@ -1,6 +1,6 @@
 🌱 An XJTUer
 
-🔭 Major in BME ( Medicine & Engineering )
+🔭 Major in BME ( Medicine & Engineering Bachelor)
 
 📫 Find me in Genshin Impact! 😋
 
